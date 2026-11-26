@@ -1,2 +1,2 @@
 Kokoelma satunnaisia java-kurssitehtäviä /
-random assortment of course-assignment projects
+Random assortment of course-assignment java-projects
